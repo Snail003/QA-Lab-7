@@ -1,0 +1,54 @@
+
+=== 2026-12-06T18:44:58 | baseline | port 5201 ===
+STDOUT:
+Connecting to host 192.168.0.120, port 5201
+[  4] local 192.168.0.92 port 60510 connected to 192.168.0.120 port 5201
+[ ID] Interval           Transfer     Bitrate
+[  4]   0.00-1.00   sec   103 MBytes   857 Mbits/sec                  
+[  4]   1.00-2.02   sec   105 MBytes   871 Mbits/sec                  
+[  4]   2.02-3.01   sec  97.2 MBytes   816 Mbits/sec                  
+[  4]   3.01-4.01   sec   107 MBytes   901 Mbits/sec                  
+[  4]   4.01-5.01   sec   102 MBytes   857 Mbits/sec                  
+[  4]   5.01-6.01   sec   111 MBytes   924 Mbits/sec                  
+[  4]   6.01-7.01   sec   108 MBytes   909 Mbits/sec                  
+[  4]   7.01-8.01   sec  56.9 MBytes   480 Mbits/sec                  
+[  4]   8.01-9.00   sec  76.1 MBytes   640 Mbits/sec                  
+[  4]   9.00-10.01  sec  95.2 MBytes   798 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate
+[  4]   0.00-10.01  sec   961 MBytes   806 Mbits/sec                  sender
+[  4]   0.00-10.02  sec   960 MBytes   804 Mbits/sec                  receiver
+
+iperf Done.
+STDERR:
+No errors
+
+=== 2026-12-06T18:55:20 | slow | port 5201 ===
+STDOUT:
+Connecting to host 192.168.0.120, port 5201
+[  4] local 192.168.0.92 port 63287 connected to 192.168.0.120 port 5201
+[ ID] Interval           Transfer     Bitrate
+[  4]   0.00-1.00   sec   640 KBytes  5.24 Mbits/sec                  
+[  4]   1.00-2.01   sec   640 KBytes  5.18 Mbits/sec                  
+[  4]   2.01-3.01   sec   640 KBytes  5.27 Mbits/sec                  
+[  4]   3.01-4.00   sec   640 KBytes  5.28 Mbits/sec                  
+[  4]   4.00-5.01   sec   512 KBytes  4.17 Mbits/sec                  
+[  4]   5.01-6.01   sec   640 KBytes  5.26 Mbits/sec                  
+[  4]   6.01-7.00   sec   640 KBytes  5.26 Mbits/sec                  
+[  4]   7.00-8.01   sec   640 KBytes  5.19 Mbits/sec                  
+[  4]   8.01-9.01   sec   512 KBytes  4.21 Mbits/sec                  
+[  4]   9.01-10.01  sec   640 KBytes  5.21 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate
+[  4]   0.00-10.01  sec  6.00 MBytes  5.03 Mbits/sec                  sender
+[  4]   0.00-10.02  sec  6.00 MBytes  5.03 Mbits/sec                  receiver
+
+iperf Done.
+STDERR:
+No errors
+
+=== 2026-12-06T19:21:54 | closed | port 123 ===
+STDOUT:
+No output
+STDERR:
+iperf3: error - unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Connection refused
